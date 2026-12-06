@@ -1,3 +1,17 @@
+# XLinear 课程复现与改进
+
+本仓库包含 XLinear（AAAI 2026）的复现代码，以及时间门控投影权重共享和近等参消融。环境、实验入口和数据获取命令见[课程 README](README-course.md)。
+
+本项目基于[作者仓库](https://github.com/Zaiwen/XLinear)的[固定提交](https://github.com/Zaiwen/XLinear/tree/8398e656e945da84a79e8b2f64af8f3f68842e19)，保留作者历史和 MIT 许可。克隆课程仓库后，可添加原作者仓库作为上游远程：
+
+```bash
+git remote add upstream https://github.com/Zaiwen/XLinear.git
+```
+
+下方为作者仓库的原始说明。
+
+---
+
 ## (AAAI26) XLinear: A Lightweight and Accurate MLP-Based Model for Long-Term Time Series Forecasting with Exogenous Inputs
 
 This is the official implementation of **XLinear: A Lightweight and Accurate MLP-Based Model for Long-Term Time Series Forecasting with Exogenous Inputs**.

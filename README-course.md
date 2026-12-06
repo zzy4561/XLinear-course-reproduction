@@ -6,9 +6,9 @@
 
 ## Git 来源
 
-- `origin` 指向 `https://github.com/Zaiwen/XLinear.git`。官方提交为 `8398e656e945da84a79e8b2f64af8f3f68842e19`，提交已保留在 `.git` 中。
+- 原作者仓库为 `https://github.com/Zaiwen/XLinear.git`，可按首页说明添加 `upstream` 远程。官方提交为 `8398e656e945da84a79e8b2f64af8f3f68842e19`，提交已保留在 `.git` 中。
 - 作者的模型、数据加载器、训练入口和 Bash 文件按该提交保存。新增命令位于 `project/`。`git diff 8398e65 HEAD` 可审查课程改动。
-- 压缩包的 `logs/` 和 `reports/` 与 `repository/` 同级。每次新运行都可改用新的日志目录。作者入口按模型 ID 命名 checkpoint，连续复跑同一配置会覆盖其旧 checkpoint。若需做 `eval`，可在跑下一颗种子前复核当前权重。压缩包归档逐轮日志与结果，运行时生成权重。
+- 课程 ZIP 中的 `logs/` 和 `reports/` 与 `repository/` 同级。此 GitHub 仓库提供用于重跑的源代码和命令。每次新运行都可改用新的日志目录。作者入口按模型 ID 命名 checkpoint，连续复跑同一配置会覆盖其旧 checkpoint。若需做 `eval`，可在跑下一颗种子前复核当前权重。压缩包归档逐轮日志与结果，运行时生成权重。
 
 ## 安装
 
@@ -23,7 +23,7 @@ $projectPython = '.\.venv\Scripts\python.exe'
 & $projectPython project/get_data.py
 ```
 
-实际单卡环境为 RTX 3060 Laptop 6 GB、驱动 595.71、CUDA runtime 12.4、Python 3.11.16 和 PyTorch 2.6.0+cu124。固定的完整版本见 `../logs/requirements-cuda.txt`。如果已经用 `uv`，可使用 `uv pip install --python .venv/Scripts/python.exe -r requirements.txt --index https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match`。
+实际单卡环境为 RTX 3060 Laptop 6 GB、驱动 595.71、CUDA runtime 12.4、Python 3.11.16 和 PyTorch 2.6.0+cu124。固定的完整版本见 [`project/requirements-cuda.txt`](project/requirements-cuda.txt)。如果已经用 `uv`，可使用 `uv pip install --python .venv/Scripts/python.exe -r requirements.txt --index https://download.pytorch.org/whl/cu124 --index-strategy unsafe-best-match`。
 
 取数脚本需 `curl`，从 ETT 的固定 Git 提交 `1d16c8f4f943005d613b5bc962e9eeb06058cf07` 取两个原始 CSV，逐个校验 SHA-256。数据由 Zhou 等发布，来源及署名见 [ETDataset](https://github.com/zhouhaoyi/ETDataset)，原始发布采用 [CC BY-ND 4.0](https://github.com/zhouhaoyi/ETDataset/blob/1d16c8f4f943005d613b5bc962e9eeb06058cf07/LICENSE)。训练拟合范围及窗口数见复现报告。
 

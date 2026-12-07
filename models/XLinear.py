@@ -1,6 +1,8 @@
 import torch
 from torch import nn
 
+from models.spee import augment_sources, configure_spee, forward_backbone, project_multivariate
+
 class Model(nn.Module):
     def __init__(self, configs):
         super().__init__()
@@ -31,8 +33,11 @@ class Model(nn.Module):
             nn.Dropout(self.head_dropout),
             nn.Linear(2 * self.d_model, self.pred_len)
         )
+        configure_spee(self, configs)
     
     def forcast_multi(self, x_enc):
+        original_history = x_enc
+        means = stdev = None
         if self.norm:
             means = x_enc.mean(1, keepdim=True).detach()
             x_enc = x_enc - means
@@ -40,7 +45,7 @@ class Model(nn.Module):
             x_enc /= stdev
         
         x_enc = x_enc.permute(0, 2, 1)
-        en = self.backbone(x_enc)
+        en = forward_backbone(self, x_enc, means, stdev, original_history)
         dec_out = self.head(en).permute(0, 2, 1)
         
         if self.norm:
@@ -50,6 +55,8 @@ class Model(nn.Module):
         return dec_out
     
     def forcast_exogenous(self, x_enc):
+        original_history = x_enc
+        means = stdev = None
         if self.norm:
             means = x_enc.mean(1, keepdim=True).detach()
             x_enc = x_enc - means
@@ -57,7 +64,7 @@ class Model(nn.Module):
             x_enc /= stdev
         
         x_enc = x_enc.permute(0, 2, 1)
-        en = self.backbone(x_enc)
+        en = forward_backbone(self, x_enc, means, stdev, original_history)
         dec_out = self.head(en).permute(0, 2, 1)
         
         if self.norm:
@@ -91,13 +98,13 @@ class Forcast_multi(nn.Module):
         
         self.ex_attention = Gating_Block(2 * channel, c_ff, c_dropout)
     
-    def forward(self, x):
+    def forward(self, x, window_stats=None, source_history=None):
         # in: [batch_size, channel, seq_len]
         # out:[batch_size, channel, 2 * d_model]
         b, _, _ = x.shape
         
         # The emb is both an endogenous and an exogenous variable sequence.
-        emb = self.projection(x)                                # [b, c, d]
+        emb, source = project_multivariate(self.projection, x, source_history)
         
         glob_token = self.glob_token.repeat([b, 1, 1])          # [b, c, d]
         en_emb = torch.concat([emb, glob_token], dim=-1)        # [b, c, 2d]
@@ -107,7 +114,8 @@ class Forcast_multi(nn.Module):
         origin_atten = en_atten[:, :, :self.d_model]            # [b, c, d]
         glob_atten = en_atten[:, :, self.d_model:]              # [b, c, d]
         
-        ex_emb = torch.concat([emb, glob_atten], dim=1)         # [b, 2c, d]
+        source = augment_sources(self, source, window_stats)
+        ex_emb = torch.concat([source, glob_atten], dim=1)      # [b, 2c, d]
         ex_atten = self.ex_attention(ex_emb.permute(0, 2, 1))   # [b, d, 2c]
         
         glob = ex_atten[:, :, self.channel:]                    # [b, d, c]
@@ -135,9 +143,9 @@ class Forcast_with_exogenous(nn.Module):
         
         self.cross = Gating_Block(channel, c_ff, c_dropout)
     
-    def forward(self, x):
+    def forward(self, x, window_stats=None, source_history=None):
         b, _, _ = x.shape
-        embed = self.projection(x)                              # [b, c, d]
+        embed = self.projection(x if source_history is None else source_history)
         en = embed[:, -1:, :]                                   # [b, 1, d]
         ex = embed[:, :-1, :]                                   # [b, c-1, d]
         
@@ -149,6 +157,8 @@ class Forcast_with_exogenous(nn.Module):
         origin_atten = en_atten[:, :, :self.d_model]            # [b, 1, d]
         glob = en_atten[:, :, self.d_model:]                    # [b, 1, d]
         
+        if window_stats is not None:
+            ex = augment_sources(self, ex, window_stats[:, :-1])
         ex_d = torch.concat([ex, glob], dim=1)                  # [b, c, d]
         ex_atten = self.cross(ex_d.permute(0, 2, 1))            # [b, d, c]
         

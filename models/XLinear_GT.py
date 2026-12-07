@@ -1,6 +1,8 @@
 import torch
 from torch import nn
 
+from models.spee import augment_sources, configure_spee, forward_backbone, project_multivariate
+
 class Model(nn.Module):
     def __init__(self, configs):
         super().__init__()
@@ -15,6 +17,7 @@ class Model(nn.Module):
         self.head_dropout = configs.head_dropout
         self.t_dropout = configs.t_dropout
         self.c_dropout = configs.c_dropout
+        self.feature = getattr(configs, 'features', 'M')
         
         self.backbone = Backbone(
             self.seq_len, self.d_model, self.channel, self.t_ff,
@@ -25,10 +28,13 @@ class Model(nn.Module):
             nn.Dropout(self.head_dropout),
             nn.Linear(self.d_model, self.pred_len)
         )
+        configure_spee(self, configs)
         
 
     def forward(self, x_enc):
         # [batch_size, seq_len, channel]
+        original_history = x_enc
+        means = stdev = None
         if self.norm:
             # Normalization
             means = x_enc.mean(1, keepdim=True).detach()
@@ -38,7 +44,7 @@ class Model(nn.Module):
         
         x_enc = x_enc.permute(0, 2, 1)                                  # [b, c, s]
         
-        en = self.backbone(x_enc)                                   # [b, c, d]
+        en = forward_backbone(self, x_enc, means, stdev, original_history)
         
         dec_out = self.head(en).permute(0, 2, 1)                    # [b, t, c]
         
@@ -67,11 +73,11 @@ class Backbone(nn.Module):
         
         self.ex_attention = Attention(2 * channel, c_ff, c_dropout)
     
-    def forward(self, x):
+    def forward(self, x, window_stats=None, source_history=None):
         # in: [batch_size, channel, seq_len]
         # out:[batch_size, channel, 2 * d_model]
         b, _, _ = x.shape
-        emb = self.projection(x)                                # [b, c, d]
+        emb, source = project_multivariate(self.projection, x, source_history)
         
         glob_token = self.glob_token.repeat([b, 1, 1])          # [b, c, d]
         en_emb = torch.concat([emb, glob_token], dim=-1)        # [b, c, 2d]
@@ -81,7 +87,8 @@ class Backbone(nn.Module):
         origin_atten = en_atten[:, :, :self.d_model]            # [b, c, d]
         glob_atten = en_atten[:, :, self.d_model:]              # [b, c, d]
         
-        ex_emb = torch.concat([emb, glob_atten], dim=1)         # [b, 2c, d]
+        source = augment_sources(self, source, window_stats)
+        ex_emb = torch.concat([source, glob_atten], dim=1)      # [b, 2c, d]
         ex_atten = self.ex_attention(ex_emb.permute(0, 2, 1))   # [b, d, 2c]
         
         glob = ex_atten[:, :, self.channel:]                    # [b, d, c]

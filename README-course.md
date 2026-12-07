@@ -1,6 +1,8 @@
-# XLinear 课程复现与门控压缩
+# XLinear 课程复现与等价推理优化
 
 本仓库以 Chen、Jin、Huang、Feng 的 **XLinear: A Lightweight and Accurate MLP-Based Model for Long-Term Time Series Forecasting with Exogenous Inputs** 为底座。论文于 2026 年 3 月 14 日发表于 AAAI-26 正式技术轨，40(24), 20325–20335。复现目标为表 2 的 ETTh1 和 ETTh2，MS，96 小时历史到 96 小时预测。
+
+各数据集的结果、原始运行日志、历史脚本和复现包汇总在[实验总览](experiments/README.md)。
 
 [论文出版记录](https://doi.org/10.1609/aaai.v40i24.39121) · [作者仓库](https://github.com/Zaiwen/XLinear) · [论文表 2](https://ojs.aaai.org/index.php/AAAI/article/download/39121/43083#page=5) · [CCF 会议目录](https://www.ccf.org.cn/Academic_Evaluation/AI/)
 
@@ -79,7 +81,29 @@ Remove-Item Env:CUDA_VISIBLE_DEVICES
 
 归档的 CPU 诊断采用 Python 3.13.13 / Torch 2.11.0+cpu，详细环境在报告中。命令同样可在上述 3.11 环境以 CPU 模式跑通，软件差异会改变级别很小的数值。请用单独日志保留各环境结果。
 
+也可以用作者 ETTh1 脚本的 96→96 参数在同一张 GPU 上复核 RQ5。基线、训练分位数历史截断、学习率翻倍、三轮、AMP 分别记录，每次只改对应配置。三轮条件使用对应训练长度的原调度器配置。下面的命令把诊断权重保存在独立目录。
+
+```powershell
+& $projectPython project/run_ett_rq5_audit.py --logs run-logs/ett-rq5 --checkpoints checkpoints/ett-rq5
+```
+
 ## 其他两篇候选
 
 - Zhongde An 等。*FreDN: Spectral Disentanglement for Time Series Forecasting via Learnable Frequency Decomposition*。AAAI-26，19623–19631。核验克隆 `cc0b87c818a5ad96b2664957fc2cb1c1e518589d`。[出版记录](https://doi.org/10.1609/aaai.v40i24.39042) · [官方代码](https://github.com/An-z-d/FreDN)
 - Xiangfei Qiu 等。*DAG: A Dual Correlation Network for Time Series Forecasting with Exogenous Variables*。ICML 2026，PMLR 306，102439–102458。核验克隆 `0758990e2c73bb54138ea3e7b11a35cbc5476bcc`。[会议论文集](https://proceedings.mlr.press/v306/qiu26x.html) · [官方代码](https://github.com/decisionintelligence/DAG)
+
+## 主创新实验：Traffic 等价推理重写
+
+复现实验仍使用上面的 ETT 设置。创新实验使用 Traffic 的多变量预测，输入过去 96 小时，预测全部 862 个传感器未来 96 小时。模型维度为 2,048，时间门控宽度为 400，和作者的 Traffic 96 步设置一致。训练在单张 GPU 上使用 BF16 autocast 和 FP32 参数，每个种子固定三轮，按验证 MSE 选取 checkpoint。三轮是本项目对照的固定预算。
+
+每个种子的原版和转换版共用同一份 checkpoint。推理使用严格 FP32，并关闭 TF32。全部测试窗口用于核对 MSE、MAE 和逐点误差。延迟在固定的真实验证窗口上交错测量。临时显存是每次前向的峰值额外分配量。每种方法和批量取 41 次测量的中位数，再汇总三个种子的均值和样本标准差。
+
+```powershell
+curl.exe -fL 'https://huggingface.co/datasets/thuml/Time-Series-Library/resolve/main/traffic/traffic.csv' -o dataset/traffic.csv
+& $projectPython project/traffic_inference.py --data dataset/traffic.csv --output run-logs/traffic-inference --epochs 3 --seeds 2025 2026 2027
+& $projectPython project/summarize_traffic_inference.py --run-dir run-logs/traffic-inference --output run-figures/traffic-inference
+```
+
+数据文件 SHA-256 为 `cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16`，运行入口在读取前校验。完整日志、每种子的权重及协议写到 `run-logs/traffic-inference/`。汇总输出包含三种子的误差、时延、显存、训练曲线和消融图。重新跑一组实验时使用新的输出目录。
+
+部署时先载入原模型权重并调用 `eval()`，再用 `project/fold_xlinear_inference.py` 生成推理快照。单条请求评估 `FoldedXLinear(model, 'fold_split_matmul')`，批量 16 评估 `TiledFoldedXLinear(model, 256)`。切换 checkpoint 后重新转换。BF16 仅用于这一协议的训练部分。

@@ -1,0 +1,9 @@
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 1, "val_mse": 0.6266139915544638, "val_mae": 0.42410998140111456, "seconds": 3.5840367000200786}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 2, "val_mse": 0.5787698715386126, "val_mae": 0.39421213272352296, "seconds": 7.1583288999972865}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 3, "val_mse": 0.5575104167409553, "val_mae": 0.3826727218176125, "seconds": 10.7327621000004}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 4, "val_mse": 0.53884258908278, "val_mae": 0.37105648974229094, "seconds": 14.308110300044063}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 5, "val_mse": 0.5264137023195256, "val_mae": 0.3650954594266497, "seconds": 17.887951700016856}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 6, "val_mse": 0.5152645673637417, "val_mae": 0.35981463706315103, "seconds": 21.467027300037444}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 7, "val_mse": 0.5053952733521018, "val_mae": 0.3551227626131001, "seconds": 25.039026900019962}
+{"seed": 2027, "method": "static", "epochs": 8, "epoch": 8, "val_mse": 0.4985184104005447, "val_mae": 0.35104596091646595, "seconds": 28.617131400038488}
+{"seed": 2027, "method": "static", "epochs": 8, "val_mse": 0.4985184104005447, "best_epoch": 8, "test_mse": 0.5920467981947649, "test_mae": 0.38251137887963277, "updates": 6040, "params": 241990, "seconds": 29.014197800017428}

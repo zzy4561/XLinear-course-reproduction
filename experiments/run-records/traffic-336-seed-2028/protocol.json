@@ -1,0 +1,28 @@
+{
+  "seed": 2028,
+  "epochs": 3,
+  "training_batch": 16,
+  "horizon": 336,
+  "history": 96,
+  "channels": 862,
+  "model_width": 2048,
+  "temporal_width": 336,
+  "variable_width": 48,
+  "t_dropout": 0.3,
+  "c_dropout": 0.1,
+  "head_dropout": 0.7,
+  "embed_dropout": 0.3,
+  "dataset_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+  "lr": 0.0001,
+  "optimizer": "fused Adam",
+  "training_precision": "BF16 CUDA autocast with FP32 parameters",
+  "best_checkpoint": "minimum validation MSE",
+  "split_windows": {
+    "train": 11849,
+    "val": 1421,
+    "test": 3173
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8"
+}

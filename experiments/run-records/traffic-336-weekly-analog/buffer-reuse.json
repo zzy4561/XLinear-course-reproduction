@@ -1,0 +1,68 @@
+{
+  "equivalence_max_abs": 0,
+  "equivalence_test_windows": 64,
+  "repetitions": 41,
+  "context": "identical weekly signal buffers reused for both forecast weeks; each week retains its own correction coefficients",
+  "timing": {
+    "1": {
+      "old_eager": {
+        "median_ms": 1.5605000080540776,
+        "p25_ms": 1.52160000288859,
+        "p75_ms": 1.6811999958008528,
+        "peak_extra_mib": 16.771484375
+      },
+      "original_correction_eager": {
+        "median_ms": 2.2114000166766346,
+        "p25_ms": 2.16599996201694,
+        "p75_ms": 3.120599954854697,
+        "peak_extra_mib": 9.662109375
+      },
+      "shared_week_eager": {
+        "median_ms": 2.39730003522709,
+        "p25_ms": 2.2465999936684966,
+        "p75_ms": 3.6487000179477036,
+        "peak_extra_mib": 9.662109375
+      },
+      "old_graph": {
+        "median_ms": 1.3614000054076314,
+        "p25_ms": 1.3334000250324607,
+        "p75_ms": 1.4155000098980963
+      },
+      "shared_week_graph": {
+        "median_ms": 1.0440999758429825,
+        "p25_ms": 1.0268999612890184,
+        "p75_ms": 1.1055999784730375
+      }
+    },
+    "16": {
+      "old_eager": {
+        "median_ms": 24.860199948307127,
+        "p25_ms": 24.518100020941347,
+        "p75_ms": 25.23449994623661,
+        "peak_extra_mib": 88.1875
+      },
+      "original_correction_eager": {
+        "median_ms": 16.499500023201108,
+        "p25_ms": 16.339799971319735,
+        "p75_ms": 16.61890000104904,
+        "peak_extra_mib": 126.11328125
+      },
+      "shared_week_eager": {
+        "median_ms": 15.371199988294393,
+        "p25_ms": 15.21749998209998,
+        "p75_ms": 15.7687000464648,
+        "peak_extra_mib": 88.1875
+      },
+      "old_graph": {
+        "median_ms": 24.321000033523887,
+        "p25_ms": 24.04650003882125,
+        "p75_ms": 24.640200019348413
+      },
+      "shared_week_graph": {
+        "median_ms": 14.79379995726049,
+        "p25_ms": 14.620899979490787,
+        "p75_ms": 15.020899998489767
+      }
+    }
+  }
+}

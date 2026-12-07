@@ -1,0 +1,29 @@
+{
+  "1": {
+    "mean_train_abs": 0.22883453965187073,
+    "signed_val_mean": 0.16638842225074768,
+    "fraction_kept_in_group": {
+      "random": 0.03654292343387471,
+      "pearson": 0.13109048723897912,
+      "innovation": 0.13152552204176335
+    }
+  },
+  "3": {
+    "mean_train_abs": 0.12843669950962067,
+    "signed_val_mean": 0.0761837437748909,
+    "fraction_kept_in_group": {
+      "random": 0.03538283062645012,
+      "pearson": 0.0872969837587007,
+      "innovation": 0.07279582366589327
+    }
+  },
+  "6": {
+    "mean_train_abs": 0.07600487768650055,
+    "signed_val_mean": 0.04383146017789841,
+    "fraction_kept_in_group": {
+      "random": 0.040458236658932716,
+      "pearson": 0.029437354988399073,
+      "innovation": 0.025812064965197216
+    }
+  }
+}

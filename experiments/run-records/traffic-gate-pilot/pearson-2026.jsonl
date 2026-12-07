@@ -1,0 +1,9 @@
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 1, "val_mse": 0.624337373520137, "val_mae": 0.4213794378439798, "seconds": 3.703459499985911}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 2, "val_mse": 0.5858228569738315, "val_mae": 0.3957220347278019, "seconds": 7.680349999980535}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 3, "val_mse": 0.5624094727356764, "val_mae": 0.3796137663884812, "seconds": 11.355199199984781}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 4, "val_mse": 0.5495165609616225, "val_mae": 0.3726866222066105, "seconds": 15.066800499975216}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 5, "val_mse": 0.537610764266916, "val_mae": 0.36725672088067396, "seconds": 18.929584299970884}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 6, "val_mse": 0.5291071708993924, "val_mae": 0.3649260569791883, "seconds": 22.60458819998894}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 7, "val_mse": 0.5209000949887655, "val_mae": 0.36089845304495, "seconds": 26.302343699964695}
+{"seed": 2026, "method": "pearson", "epochs": 8, "epoch": 8, "val_mse": 0.5147292784669214, "val_mae": 0.35735301866917907, "seconds": 29.99737279996043}
+{"seed": 2026, "method": "pearson", "epochs": 8, "val_mse": 0.5147292784669214, "best_epoch": 8, "test_mse": 0.6109957507458134, "test_mae": 0.38779603151642406, "updates": 6040, "params": 182112, "seconds": 30.385880100016948}

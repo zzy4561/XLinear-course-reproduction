@@ -1,0 +1,9 @@
+# Traffic onset diagnostic
+
+Decision: mandatory diagnostic. It will distinguish whether the signed area contributes predictive signal on top of ordinary lead-lag features. A clean decision is likely because timestamps, eligible outcomes and controls are available. Positive direction is genuinely uncertain.
+
+Target: a new sensor-specific upper-tail episode starting 1–6 hours after issue time. "High" is above the sensor's train P95. An episode starts after two non-high hours and contains at least two consecutive high hours. At issue time the sensor must have spent at least two hours below the threshold. All target readings are used solely to label evaluation; features use measured rows up to issue time, plus known calendar values.
+
+Train-only normalization, hour-of-week medians, and four candidate channels per target from mean-centered residual lag correlation at 1/2/3 hours. Two primary logistic heads share 12-hour windows, data, candidates, common history/calendar features, parameter count and regularization. The varied scalar is a standard weighted antisymmetric lag-3 covariance, or weighted signed area. Lag-1 and lag-2 covariance remain in both. An optional combined probe tests whether area adds value above all lag features, at one extra scalar.
+
+Primary metric is average precision (AP). Validation fixes a 5% alert-budget threshold, reported on test with subsequent 1–3h and 4–6h recall. Brier score measures probability error. Paired 48-hour resampling of day-level AP is a secondary stability check. Proceed to an XLinear correction head only if matched area improves AP by at least 0.005 on both validation and final-period evaluation, with Brier worsening by no more than 0.001. Otherwise record a negative or boundary result. No tuning after opening test results. The existing project test period has already been used for previous forecast-error experiments; this new fixed protocol is a retrospective diagnostic, not external confirmation.

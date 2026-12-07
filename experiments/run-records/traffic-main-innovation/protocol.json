@@ -1,0 +1,27 @@
+{
+  "seeds": [
+    2025,
+    2026,
+    2027
+  ],
+  "epochs": 3,
+  "train_batch": 16,
+  "width": 2048,
+  "temporal_width": 400,
+  "channels": 862,
+  "history_steps": 96,
+  "forecast_steps": 96,
+  "traffic_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+  "precision_training": "BF16 autocast with FP32 parameters and fused Adam",
+  "precision_inference": "FP32 with TF32 disabled",
+  "timing_repeats": 41,
+  "input_windows": {
+    "train": 12089,
+    "val": 1661,
+    "test": 3413
+  },
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "cuda": "12.8",
+  "python": "3.13.5"
+}

@@ -1,0 +1,5 @@
+{"event": "start", "seed": 2026, "history": 96, "epochs": 3, "batch": 16, "lr": 0.0002}
+{"event": "epoch", "seed": 2026, "history": 96, "epoch": 1, "updates": 1132, "train_mse": 0.19984929263591766, "val_mse": 0.14731651486787956, "val_mae": 0.2367138126681599, "seconds": 44.40553629997885}
+{"event": "epoch", "seed": 2026, "history": 96, "epoch": 2, "updates": 2264, "train_mse": 0.16112695634365082, "val_mse": 0.1335533205739865, "val_mae": 0.2260776314538037, "seconds": 88.0213989999611}
+{"event": "epoch", "seed": 2026, "history": 96, "epoch": 3, "updates": 3396, "train_mse": 0.149105966091156, "val_mse": 0.12782960888689354, "val_mae": 0.220511144146695, "seconds": 131.73737149999943}
+{"event": "complete", "seed": 2026, "history": 96, "epoch": 3, "steps": 3396, "sha256": "1ce8da2a45c839c5259195508438d49266a3e446ccd9ef269093e57fdf3e3a00"}

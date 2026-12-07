@@ -1,0 +1,33 @@
+{
+  "weights": [
+    0.2701658606529236,
+    0.3285856246948242,
+    0.31766200065612793,
+    0.09448852390050888
+  ],
+  "seed": 2025,
+  "methods": [
+    "same_time_last_week_only",
+    "validation_fitted_convex_blend"
+  ],
+  "val": {
+    "same_time_last_week_only": {
+      "mse": 0.5253107297981248,
+      "mae": 0.23672721218963907
+    },
+    "validation_fitted_convex_blend": {
+      "mse": 0.39389069672657273,
+      "mae": 0.25060226477287034
+    }
+  },
+  "test": {
+    "same_time_last_week_only": {
+      "mse": 0.6198791828956323,
+      "mae": 0.295654824663861
+    },
+    "validation_fitted_convex_blend": {
+      "mse": 0.4172036703346838,
+      "mae": 0.2835084568372375
+    }
+  }
+}

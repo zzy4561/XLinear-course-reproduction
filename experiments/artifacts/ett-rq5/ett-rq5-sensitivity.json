@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "mse": 0.05520923063158989,
+    "mae": 0.17789098620414734,
+    "epochs": 12,
+    "log": "ett-rq5-baseline.log",
+    "mse_delta": 0.0,
+    "mae_delta": 0.0
+  },
+  "clip-history": {
+    "mse": 0.05591356009244919,
+    "mae": 0.1771872341632843,
+    "epochs": 12,
+    "log": "ett-rq5-clip-history.log",
+    "mse_delta": 0.0007043294608592987,
+    "mae_delta": -0.0007037520408630371
+  },
+  "double-lr": {
+    "mse": 0.056058596819639206,
+    "mae": 0.17977428436279297,
+    "epochs": 7,
+    "log": "ett-rq5-double-lr.log",
+    "mse_delta": 0.0008493661880493164,
+    "mae_delta": 0.0018832981586456299
+  },
+  "three-epochs": {
+    "mse": 0.055997468531131744,
+    "mae": 0.17938464879989624,
+    "epochs": 3,
+    "log": "ett-rq5-three-epochs.log",
+    "mse_delta": 0.0007882378995418549,
+    "mae_delta": 0.0014936625957489014
+  },
+  "amp": {
+    "mse": 0.05521286651492119,
+    "mae": 0.17791064083576202,
+    "epochs": 12,
+    "log": "ett-rq5-amp.log",
+    "mse_delta": 3.635883331298828e-06,
+    "mae_delta": 1.965463161468506e-05
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "analysis_type": "post-hoc rescue on the validation partition; alpha fit only before a horizon embargo",
+  "mix_weight": 0.07440022876788417,
+  "fit_windows": 1107,
+  "holdout_windows": 459,
+  "baseline": {
+    "mse": 0.46218633422680155,
+    "mae": 0.2828950145897403,
+    "high_mse": 4.481763899784845,
+    "ordinary_mse": 0.18170638042511236,
+    "daily_top_two_mae": 0.6773792609947372
+  },
+  "output_blend": {
+    "mse": 0.46233062036379946,
+    "mae": 0.28312768737446553,
+    "high_mse": 4.4675476357055475,
+    "ordinary_mse": 0.1828527237175053,
+    "daily_top_two_mae": 0.6744715022166541
+  },
+  "weight_interpolation": {
+    "mse": 0.4622056801523364,
+    "mae": 0.28323936920519804,
+    "high_mse": 4.4677245784493556,
+    "ordinary_mse": 0.18270671857671417,
+    "daily_top_two_mae": 0.6782384694620169
+  }
+}

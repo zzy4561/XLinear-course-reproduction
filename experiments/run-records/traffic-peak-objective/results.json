@@ -1,0 +1,32 @@
+{
+  "seed": 2025,
+  "coefficient": 0.1,
+  "epochs": 3,
+  "validation_gate_passed": false,
+  "comparisons": {
+    "baseline": {
+      "val": {
+        "mse": 0.4008963691491059,
+        "mae": 0.28307462150258367,
+        "high_mse": 3.9623405855653786,
+        "ordinary_mse": 0.16143044509338628,
+        "daily_top_two_mae": 0.7279285805211669
+      },
+      "epoch": 3,
+      "state_hash": "61278e5590fe61cbbe914c00d5616d0285f29f5d0176a3a542e2e1b82178b146"
+    },
+    "peak_loss": {
+      "val": {
+        "mse": 0.40689867671936397,
+        "mae": 0.29140437622165266,
+        "high_mse": 3.7900699714005595,
+        "ordinary_mse": 0.17941954435355056,
+        "daily_top_two_mae": 0.6986193290850705
+      },
+      "epoch": 3,
+      "state_hash": "4fb2ca19785d8d351ec3f4fbb93862ccb4a5a8c8e162e5582fc4799772e8c97d"
+    }
+  },
+  "precision": "FP32 TF32 off",
+  "evaluation_scope": "existing Traffic protocol; test if used is retrospective"
+}

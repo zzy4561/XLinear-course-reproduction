@@ -1,0 +1,270 @@
+{
+  "local_correction": {
+    "seed": 2025,
+    "metric": "forecast MSE/MAE",
+    "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "precision": "FP32 TF32 off",
+    "firings_quantile": 0.9,
+    "eval_high_quantile": 0.95,
+    "shifts": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "validation_fit_windows": 1107,
+    "validation_holdout_windows": 459,
+    "validation_holdout": {
+      "points": 37983168,
+      "high_points": 2477529,
+      "metrics": {
+        "original": {
+          "mse": 0.4621863342311868,
+          "mae": 0.2828950145909525,
+          "high_mse": 4.481763899825903,
+          "ordinary_mse": 0.1817063804269386
+        },
+        "amplitude_only": {
+          "mse": 0.4621610419296732,
+          "mae": 0.28243956584726326,
+          "high_mse": 4.550549964727078,
+          "ordinary_mse": 0.17687953722251026
+        },
+        "local_mass_and_shift": {
+          "mse": 0.4621610419296732,
+          "mae": 0.28243956584726326,
+          "high_mse": 4.550549964727078,
+          "ordinary_mse": 0.17687953722251026
+        }
+      },
+      "oracle": {
+        "truly_high_sensor_days": 862551,
+        "peak_time_mae_hours": 2.120209703542167,
+        "peak_signed_error": -0.9885773871943058,
+        "favorable_local_shift_oracle_percent": 5.816724749609881,
+        "favorable_amplitude_oracle_percent": 22.955536628341278,
+        "note": "Oracle uses realized outcomes to choose one shift/gain per sensor-day; it diagnoses potential under this intervention and cannot forecast."
+      }
+    },
+    "weights": {
+      "amplitude_only": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0112751722335815,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9206750392913818,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9541741013526917,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.9970251321792603,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "local_mass_and_shift": [
+        [
+          0.0,
+          1.531123618147266e-18,
+          0.0,
+          1.0112751722335815,
+          2.6020852139652106e-18,
+          1.3877787807814457e-17,
+          2.42861286636753e-17
+        ],
+        [
+          1.8195311608955413e-17,
+          0.0,
+          2.5886719840242958e-17,
+          0.9206750392913818,
+          0.0,
+          0.0,
+          1.5612511283791264e-17
+        ],
+        [
+          2.2318300727997374e-18,
+          1.0688854345189825e-17,
+          0.0,
+          0.9541741013526917,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          4.480836137428832e-18,
+          0.9970251321792603,
+          0.0,
+          3.469446951953614e-18,
+          1.0408340855860843e-17
+        ]
+      ]
+    },
+    "validation_gate_passed": [],
+    "timing": {
+      "1": {
+        "baseline": {
+          "median_ms": 1.4228999498300254,
+          "p25_ms": 1.3009000103920698,
+          "p75_ms": 1.6077999607659876,
+          "peak_extra_mib": 16.732421875
+        },
+        "shift_and_gain": {
+          "median_ms": 1.6143000102601945,
+          "p25_ms": 1.366600045002997,
+          "p75_ms": 2.3778000031597912,
+          "peak_extra_mib": 16.732421875
+        }
+      },
+      "16": {
+        "baseline": {
+          "median_ms": 19.946000014897436,
+          "p25_ms": 19.000500033143908,
+          "p75_ms": 20.521000027656555,
+          "peak_extra_mib": 64.904296875
+        },
+        "shift_and_gain": {
+          "median_ms": 20.37649997510016,
+          "p25_ms": 19.65050003491342,
+          "p75_ms": 20.944599993526936,
+          "peak_extra_mib": 64.904296875
+        }
+      }
+    }
+  },
+  "train_only_peak_objective": {
+    "seed": 2025,
+    "coefficient": 0.1,
+    "epochs": 3,
+    "validation_gate_passed": false,
+    "comparisons": {
+      "baseline": {
+        "val": {
+          "mse": 0.4008963691491059,
+          "mae": 0.28307462150258367,
+          "high_mse": 3.9623405855653786,
+          "ordinary_mse": 0.16143044509338628,
+          "daily_top_two_mae": 0.7279285805211669
+        },
+        "epoch": 3,
+        "state_hash": "61278e5590fe61cbbe914c00d5616d0285f29f5d0176a3a542e2e1b82178b146"
+      },
+      "peak_loss": {
+        "val": {
+          "mse": 0.40689867671936397,
+          "mae": 0.29140437622165266,
+          "high_mse": 3.7900699714005595,
+          "ordinary_mse": 0.17941954435355056,
+          "daily_top_two_mae": 0.6986193290850705
+        },
+        "epoch": 3,
+        "state_hash": "4fb2ca19785d8d351ec3f4fbb93862ccb4a5a8c8e162e5582fc4799772e8c97d"
+      }
+    },
+    "precision": "FP32 TF32 off",
+    "evaluation_scope": "existing Traffic protocol; test if used is retrospective"
+  },
+  "training_log": [
+    {
+      "event": "start",
+      "seed": 2025,
+      "coefficient": 0.1,
+      "epochs": 3,
+      "data_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+      "width": 2048,
+      "batch": 16,
+      "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "pytorch": "2.11.0+cu128"
+    },
+    {
+      "event": "epoch",
+      "seed": 2025,
+      "epoch": 1,
+      "updates": 755,
+      "val_mse": 0.4703110262640537,
+      "val_mae": 0.32537617531430346,
+      "seconds": 76.41688069998054,
+      "train_objective": 0.6147553324699402
+    },
+    {
+      "event": "epoch",
+      "seed": 2025,
+      "epoch": 2,
+      "updates": 1510,
+      "val_mse": 0.4235787455909491,
+      "val_mae": 0.30163413427835517,
+      "seconds": 152.09849339997163,
+      "train_objective": 0.45659443736076355
+    },
+    {
+      "event": "epoch",
+      "seed": 2025,
+      "epoch": 3,
+      "updates": 2265,
+      "val_mse": 0.40689854037170775,
+      "val_mae": 0.2914047508256774,
+      "seconds": 228.32709029997932,
+      "train_objective": 0.41246476769447327
+    },
+    {
+      "event": "training_complete",
+      "seed": 2025,
+      "epochs": 3,
+      "updates": 2265
+    }
+  ],
+  "validation_weight_interpolation": {
+    "analysis_type": "post-hoc rescue on the validation partition; alpha fit only before a horizon embargo",
+    "mix_weight": 0.07440022876788417,
+    "fit_windows": 1107,
+    "holdout_windows": 459,
+    "baseline": {
+      "mse": 0.46218633422680155,
+      "mae": 0.2828950145897403,
+      "high_mse": 4.481763899784845,
+      "ordinary_mse": 0.18170638042511236,
+      "daily_top_two_mae": 0.6773792609947372
+    },
+    "output_blend": {
+      "mse": 0.46233062036379946,
+      "mae": 0.28312768737446553,
+      "high_mse": 4.4675476357055475,
+      "ordinary_mse": 0.1828527237175053,
+      "daily_top_two_mae": 0.6744715022166541
+    },
+    "weight_interpolation": {
+      "mse": 0.4622056801523364,
+      "mae": 0.28323936920519804,
+      "high_mse": 4.4677245784493556,
+      "ordinary_mse": 0.18270671857671417,
+      "daily_top_two_mae": 0.6782384694620169
+    }
+  }
+}

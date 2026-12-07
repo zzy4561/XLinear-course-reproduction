@@ -1,0 +1,9 @@
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 1, "val_mse": 0.624328035201078, "val_mae": 0.421396077926228, "seconds": 3.7059067000518553}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 2, "val_mse": 0.5858766504435177, "val_mae": 0.3958238563660326, "seconds": 7.389604200026952}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 3, "val_mse": 0.5633925882963106, "val_mae": 0.380190287399543, "seconds": 11.07019020000007}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 4, "val_mse": 0.5521816043732052, "val_mae": 0.37394572304130813, "seconds": 14.772620800009463}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 5, "val_mse": 0.5419330057437244, "val_mae": 0.36883299441440115, "seconds": 18.536396000010427}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 6, "val_mse": 0.5349218530181004, "val_mae": 0.3671355894374788, "seconds": 22.221535600023344}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 7, "val_mse": 0.5277525153355244, "val_mae": 0.363264012159796, "seconds": 26.021295500046108}
+{"seed": 2026, "method": "random", "epochs": 8, "epoch": 8, "val_mse": 0.5219976566588382, "val_mae": 0.35993949593063096, "seconds": 29.701760000025388}
+{"seed": 2026, "method": "random", "epochs": 8, "val_mse": 0.5219976566588382, "best_epoch": 8, "test_mse": 0.6182673915022829, "test_mae": 0.3904543675820843, "updates": 6040, "params": 182112, "seconds": 30.07462630001828}

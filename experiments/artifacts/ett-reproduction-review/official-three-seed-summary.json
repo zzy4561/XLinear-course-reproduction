@@ -1,0 +1,873 @@
+{
+  "device": "cuda",
+  "seed_order": [
+    2025,
+    2026,
+    2027
+  ],
+  "paper": {
+    "doi": "10.1609/aaai.v40i24.39121",
+    "table": 2,
+    "task": "96 to 96, MS",
+    "link": "https://ojs.aaai.org/index.php/AAAI/article/download/39121/43083#page=5",
+    "values": {
+      "ETTh1": {
+        "mse": 0.055,
+        "mae": 0.178
+      },
+      "ETTh2": {
+        "mse": 0.13,
+        "mae": 0.277
+      }
+    }
+  },
+  "official": {
+    "ETTh1": {
+      "runs": [
+        {
+          "dataset": "ETTh1",
+          "device": "cuda",
+          "seed": 2025,
+          "log": "official-ETTh1-2025-cuda.log",
+          "mse": 0.05520923063158989,
+          "mae": 0.17789098620414734,
+          "epochs": 12,
+          "best_epoch": 7,
+          "epoch_seconds_sum": 11.025894165039062
+        },
+        {
+          "dataset": "ETTh1",
+          "device": "cuda",
+          "seed": 2026,
+          "log": "official-ETTh1-2026-cuda.log",
+          "mse": 0.0557725727558136,
+          "mae": 0.17943847179412842,
+          "epochs": 9,
+          "best_epoch": 4,
+          "epoch_seconds_sum": 8.419572114944458
+        },
+        {
+          "dataset": "ETTh1",
+          "device": "cuda",
+          "seed": 2027,
+          "log": "official-ETTh1-2027-cuda.log",
+          "mse": 0.05515728518366814,
+          "mae": 0.17839473485946655,
+          "epochs": 10,
+          "best_epoch": 5,
+          "epoch_seconds_sum": 9.279748678207397
+        }
+      ],
+      "stats": {
+        "mse": {
+          "n": 3,
+          "mean": 0.05537969619035721,
+          "sample_sd": 0.00034123097625150464
+        },
+        "mae": {
+          "n": 3,
+          "mean": 0.17857473095258078,
+          "sample_sd": 0.0007892888305000006
+        },
+        "epochs": {
+          "n": 3,
+          "mean": 10.333333333333334,
+          "sample_sd": 1.5275252316519468
+        },
+        "best_epoch": {
+          "n": 3,
+          "mean": 5.333333333333333,
+          "sample_sd": 1.5275252316519468
+        },
+        "epoch_seconds_sum": {
+          "n": 3,
+          "mean": 9.575071652730307,
+          "sample_sd": 1.328021235396155
+        }
+      },
+      "comparison_to_paper": {
+        "mse": {
+          "absolute_delta": 0.000379696190357208,
+          "error_delta_pct": 0.6903567097403807,
+          "paper_div_run_pct": 99.31437653783424
+        },
+        "mae": {
+          "absolute_delta": 0.0005747309525807875,
+          "error_delta_pct": 0.3228825576296668,
+          "paper_div_run_pct": 99.67815661851206
+        }
+      }
+    },
+    "ETTh2": {
+      "runs": [
+        {
+          "dataset": "ETTh2",
+          "device": "cuda",
+          "seed": 2025,
+          "log": "official-ETTh2-2025-cuda.log",
+          "mse": 0.13004407286643982,
+          "mae": 0.277374267578125,
+          "epochs": 7,
+          "best_epoch": 4,
+          "epoch_seconds_sum": 6.468930006027222
+        },
+        {
+          "dataset": "ETTh2",
+          "device": "cuda",
+          "seed": 2026,
+          "log": "official-ETTh2-2026-cuda.log",
+          "mse": 0.13014650344848633,
+          "mae": 0.27753204107284546,
+          "epochs": 7,
+          "best_epoch": 4,
+          "epoch_seconds_sum": 6.651071786880493
+        },
+        {
+          "dataset": "ETTh2",
+          "device": "cuda",
+          "seed": 2027,
+          "log": "official-ETTh2-2027-cuda.log",
+          "mse": 0.1306532621383667,
+          "mae": 0.2782731354236603,
+          "epochs": 8,
+          "best_epoch": 5,
+          "epoch_seconds_sum": 7.449457168579102
+        }
+      ],
+      "stats": {
+        "mse": {
+          "n": 3,
+          "mean": 0.13028127948443094,
+          "sample_sd": 0.0003261921629291694
+        },
+        "mae": {
+          "n": 3,
+          "mean": 0.27772648135821026,
+          "sample_sd": 0.00047994387105562984
+        },
+        "epochs": {
+          "n": 3,
+          "mean": 7.333333333333333,
+          "sample_sd": 0.5773502691896257
+        },
+        "best_epoch": {
+          "n": 3,
+          "mean": 4.333333333333333,
+          "sample_sd": 0.5773502691896257
+        },
+        "epoch_seconds_sum": {
+          "n": 3,
+          "mean": 6.8564863204956055,
+          "sample_sd": 0.5215407242878984
+        }
+      },
+      "comparison_to_paper": {
+        "mse": {
+          "absolute_delta": 0.0002812794844309352,
+          "error_delta_pct": 0.2163688341776382,
+          "paper_div_run_pct": 99.78409830979243
+        },
+        "mae": {
+          "absolute_delta": 0.0007264813582102403,
+          "error_delta_pct": 0.26226763834305,
+          "paper_div_run_pct": 99.73841840552711
+        }
+      }
+    }
+  },
+  "official_pilots": [],
+  "controlled": {
+    "ETTh1": {
+      "methods": {
+        "original": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "tied": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "narrow": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "dlinear": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "seasonal": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        }
+      },
+      "paired_effects": {
+        "tied": {
+          "runs": [],
+          "stats": {
+            "mse_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mse_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "narrow": {
+          "runs": [],
+          "stats": {
+            "mse_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mse_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        }
+      }
+    },
+    "ETTh2": {
+      "methods": {
+        "original": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "tied": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "narrow": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "dlinear": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "seasonal": {
+          "runs": [],
+          "stats": {
+            "mse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "test_rmse": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "epochs": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "best_epoch": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "updates": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "peak_allocated_mib": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        }
+      },
+      "paired_effects": {
+        "tied": {
+          "runs": [],
+          "stats": {
+            "mse_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mse_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        },
+        "narrow": {
+          "runs": [],
+          "stats": {
+            "mse_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mse_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "mae_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "params_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_delta": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            },
+            "seconds_relative_pct": {
+              "n": 0,
+              "mean": null,
+              "sample_sd": null
+            }
+          }
+        }
+      }
+    }
+  }
+}

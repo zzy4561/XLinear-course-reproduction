@@ -1,0 +1,17 @@
+{
+  "history": 96,
+  "horizon": 96,
+  "narrow_width": 1024,
+  "t_ff": 400,
+  "c_ff": 64,
+  "seed_pilot": 2025,
+  "epochs": 3,
+  "batch": 16,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "dataset_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16",
+  "weekly_template": "train-only per-sensor median by hour of week",
+  "training": "identical BF16 AMP fused Adam budget and validation-MSE checkpoint selection",
+  "gate": "pilot must beat existing full-width validation MSE and MAE to proceed to a new test comparison",
+  "performance": "time baseline and candidate via equivalent split at batch 1 and tile256 at batch 16"
+}

@@ -1,0 +1,180 @@
+{
+  "gate_passed": false,
+  "primary_ap_delta_requirement": 0.005,
+  "analysis_scope": "retrospective; original Traffic test period has been used for earlier forecast analyses",
+  "features": {
+    "ordinary": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "area": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+    ],
+    "both": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ]
+  },
+  "model": "L2 logistic regression",
+  "lookback": 12,
+  "onset": {
+    "horizons": 6,
+    "per_sensor_train_quantile": 0.95,
+    "minimum_high_hours": 2,
+    "minimum_prior_below_hours": 2
+  },
+  "records": {
+    "val": {
+      "ordinary": {
+        "examples": 1374471,
+        "positives": 139503,
+        "base_rate": 0.1014957754656155,
+        "average_precision": 0.5202491762042002,
+        "auroc": 0.9106498864521133,
+        "brier": 0.062785562407958,
+        "alert_rate": 0.05000032739868648,
+        "precision": 0.6145596880274722,
+        "recall": 0.3027533458061834,
+        "recall_1_to_3_hours": 0.3784495575221239,
+        "recall_4_to_6_hours": 0.2251371991056651
+      },
+      "area": {
+        "examples": 1374471,
+        "positives": 139503,
+        "base_rate": 0.1014957754656155,
+        "average_precision": 0.5202724595965189,
+        "auroc": 0.9106522215776924,
+        "brier": 0.06278403253027579,
+        "alert_rate": 0.05000032739868648,
+        "precision": 0.6146178918572842,
+        "recall": 0.3027820190246805,
+        "recall_1_to_3_hours": 0.3784637168141593,
+        "recall_4_to_6_hours": 0.2251807543773048
+      },
+      "both": {
+        "examples": 1374471,
+        "positives": 139503,
+        "base_rate": 0.1014957754656155,
+        "average_precision": 0.5202681447960632,
+        "auroc": 0.9106527059906055,
+        "brier": 0.06278458741232726,
+        "alert_rate": 0.05000032739868648,
+        "precision": 0.6146178918572842,
+        "recall": 0.3027820190246805,
+        "recall_1_to_3_hours": 0.3784637168141593,
+        "recall_4_to_6_hours": 0.2251807543773048
+      },
+      "paired_daily_diagnostic": {
+        "blocks": 38,
+        "mean_paired_ap_delta": 2.1568684755698003e-05,
+        "interval_95": [
+          8.976141263303626e-06,
+          3.544158094018959e-05
+        ]
+      }
+    },
+    "test": {
+      "ordinary": {
+        "examples": 2730641,
+        "positives": 313490,
+        "base_rate": 0.1148045458923381,
+        "average_precision": 0.5708662908564505,
+        "auroc": 0.9117085654244449,
+        "brier": 0.06729619138603637,
+        "alert_rate": 0.048579436110422425,
+        "precision": 0.6835427770197432,
+        "recall": 0.28924048613990877,
+        "recall_1_to_3_hours": 0.32869754809600926,
+        "recall_4_to_6_hours": 0.24879035123419704
+      },
+      "area": {
+        "examples": 2730641,
+        "positives": 313490,
+        "base_rate": 0.1148045458923381,
+        "average_precision": 0.570899640644998,
+        "auroc": 0.9117159784494921,
+        "brier": 0.06729405374334538,
+        "alert_rate": 0.04859371847123075,
+        "precision": 0.6835152081512073,
+        "recall": 0.28931385371144214,
+        "recall_1_to_3_hours": 0.3288676879257434,
+        "recall_4_to_6_hours": 0.2487645109401345
+      },
+      "both": {
+        "examples": 2730641,
+        "positives": 313490,
+        "base_rate": 0.1148045458923381,
+        "average_precision": 0.5708978673716425,
+        "auroc": 0.9117168883195989,
+        "brier": 0.06729284767580945,
+        "alert_rate": 0.04859188739933225,
+        "precision": 0.6835183552269627,
+        "recall": 0.2893042840281987,
+        "recall_1_to_3_hours": 0.32888659235126944,
+        "recall_4_to_6_hours": 0.24872575049904067
+      },
+      "paired_daily_diagnostic": {
+        "blocks": 74,
+        "mean_paired_ap_delta": 3.71943448971588e-05,
+        "interval_95": [
+          2.4395215652875853e-05,
+          5.142470183804296e-05
+        ]
+      }
+    }
+  },
+  "train_rows": 12280,
+  "chosen_neighbors": 4,
+  "validation_thresholds": {
+    "ordinary": 0.5365140438079834,
+    "area": 0.5363988280296326,
+    "both": 0.5365365743637085
+  }
+}

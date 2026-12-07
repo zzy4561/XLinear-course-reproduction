@@ -1,0 +1,5 @@
+# Confirming the speed-accuracy trade-off with a 1024-wide backbone
+
+Precondition: the weekly correction passed the fixed validation gate for the full model in seed 2025 and replicated across the two existing full-width checkpoints. It also passed against the full model with the previously trained seed-2025 narrow checkpoint. Before new narrow training, time that existing checkpoint's actual weekly path. Proceed if batch-16 latency is at least 20% lower than the full optimized baseline.
+
+If it passes, train two otherwise standard width-1024 checkpoints with seeds 2026 and 2027 in the same 3-epoch BF16 protocol as seed 2025. Apply the previously frozen recipe. Fit new coefficients only on the first 1107 validation origins and hold out 459 after a 95-origin time embargo. All test numbers are comparisons on the previously examined Traffic partition. Fixed latency sample, 41 interleaved synchronized timings, FP32, include the in-memory historical gather and correction. The benchmark scope does not include retrieval over a network.

@@ -1,6 +1,6 @@
 # XLinear 课程复现与改进
 
-本仓库包含 XLinear（AAAI 2026）的复现代码，以及时间门控投影权重共享和近等参消融。环境、实验入口和数据获取命令见[课程 README](README-course.md)。
+本仓库包含 XLinear（AAAI 2026）的复现代码、Traffic 多变量预测的等价推理重写、时间门控压缩，以及周历史校正的跨数据集验证。环境、实验入口和数据获取命令见[课程 README](README-course.md)。结果、训练日志和复现包见[实验总览](experiments/README.md)。
 
 本项目基于[作者仓库](https://github.com/Zaiwen/XLinear)的[固定提交](https://github.com/Zaiwen/XLinear/tree/8398e656e945da84a79e8b2f64af8f3f68842e19)，保留作者历史和 MIT 许可。克隆课程仓库后，可添加原作者仓库作为上游远程：
 

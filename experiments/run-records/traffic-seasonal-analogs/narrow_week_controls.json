@@ -1,0 +1,130 @@
+{
+  "trials": [
+    {
+      "seed": 2025,
+      "coefficients_blend": [
+        0.2971287667751312,
+        0.3561515510082245,
+        0.33826690912246704,
+        0.12174674868583679
+      ],
+      "val": {
+        "static_blend": {
+          "mse": 0.39669530631641325,
+          "mae": 0.2533763090227036
+        },
+        "weekly_without_interaction": {
+          "mse": 0.407031151934263,
+          "mae": 0.24075602614815172
+        },
+        "weekly_with_interaction": {
+          "mse": 0.3947591167849035,
+          "mae": 0.23523145994652078
+        }
+      },
+      "test": {
+        "static_blend": {
+          "mse": 0.4282718749994374,
+          "mae": 0.2908681231458688
+        },
+        "weekly_without_interaction": {
+          "mse": 0.43120268446811255,
+          "mae": 0.2816975291381597
+        },
+        "weekly_with_interaction": {
+          "mse": 0.42432093176089225,
+          "mae": 0.2771649763701647
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "coefficients_blend": [
+        0.30287447571754456,
+        0.3644511103630066,
+        0.3426130712032318,
+        0.10073311626911163
+      ],
+      "val": {
+        "static_blend": {
+          "mse": 0.3953294034235993,
+          "mae": 0.25334032180064797
+        },
+        "weekly_without_interaction": {
+          "mse": 0.40602020303701747,
+          "mae": 0.23990411369895015
+        },
+        "weekly_with_interaction": {
+          "mse": 0.3938438761349059,
+          "mae": 0.23434093147951962
+        }
+      },
+      "test": {
+        "static_blend": {
+          "mse": 0.4280898836059987,
+          "mae": 0.28945678335194613
+        },
+        "weekly_without_interaction": {
+          "mse": 0.4302133326799461,
+          "mae": 0.28004340385831783
+        },
+        "weekly_with_interaction": {
+          "mse": 0.42342412459170403,
+          "mae": 0.27551323368528374
+        }
+      }
+    },
+    {
+      "seed": 2027,
+      "coefficients_blend": [
+        0.29501140117645264,
+        0.3521270453929901,
+        0.33248311281204224,
+        0.10164444148540497
+      ],
+      "val": {
+        "static_blend": {
+          "mse": 0.39525064497577816,
+          "mae": 0.2523578325389875
+        },
+        "weekly_without_interaction": {
+          "mse": 0.4048039338442473,
+          "mae": 0.2397061411607002
+        },
+        "weekly_with_interaction": {
+          "mse": 0.39283483077374803,
+          "mae": 0.23425065443466153
+        }
+      },
+      "test": {
+        "static_blend": {
+          "mse": 0.4262038434800446,
+          "mae": 0.2880194961464163
+        },
+        "weekly_without_interaction": {
+          "mse": 0.4288361801226875,
+          "mae": 0.27953980844175297
+        },
+        "weekly_with_interaction": {
+          "mse": 0.42215074196305796,
+          "mae": 0.27509654330865896
+        }
+      }
+    }
+  ],
+  "test_mean": {
+    "static_blend": {
+      "mse": 0.4275218673618269,
+      "mae": 0.28944813421474375
+    },
+    "weekly_without_interaction": {
+      "mse": 0.4300840657569154,
+      "mae": 0.2804269138127435
+    },
+    "weekly_with_interaction": {
+      "mse": 0.4232985994385514,
+      "mae": 0.2759249177880358
+    }
+  },
+  "scope": "post-hoc ablation; coefficients always fit before embargo from validation only, test period previously examined"
+}

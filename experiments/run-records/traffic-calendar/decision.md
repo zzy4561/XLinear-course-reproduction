@@ -1,0 +1,7 @@
+# Traffic 96-hour calendar residual diagnostic
+
+Claim: a per-sensor hour-of-week template fitted on the training split supplies predictive signal that complements the existing 96-hour XLinear model. Use validation only at this stage.
+Mechanism: the model sees four days of measurements; the known hour of week identifies recurring workday/weekend traffic. A robust template may explain a part of the signal without the large backbone, leaving it to model deviations and cross-sensor effects.
+Prior overlap: earlier experiments compressed variable gates; CycleNet studies learnt cycles and warns that outliers can distort Traffic averages. Our proposed experiment uses train-only calendar tables and a smaller XLinear residual backbone.
+Controls: the same Traffic preprocessing, original windows and metrics. Compare the existing trained checkpoint on the whole validation split, calendar-only by mean and median, and a fixed calendar/residual blend fit on the first validation segment and evaluated on the last segment with a 96-hour target embargo.
+Decision: mandatory diagnostic. Confidence of an interpretable decision is high because the old weights, targets, relative dates and chronological split are already available. Stop testing the calendar route if neither the calendar baselines nor a calendar blend shows complementary signal on validation. If useful, test a narrower backbone with and without calendar residualization on the same schedule. Touch the project test split for the new method after freezing the candidate and controls.

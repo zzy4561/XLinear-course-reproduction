@@ -1,0 +1,5 @@
+{"event": "start", "seed": 2025, "coefficient": 0.1, "epochs": 3, "data_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16", "width": 2048, "batch": 16, "device": "NVIDIA GeForce RTX 4060 Laptop GPU", "pytorch": "2.11.0+cu128"}
+{"event": "epoch", "seed": 2025, "epoch": 1, "updates": 755, "val_mse": 0.4703110262640537, "val_mae": 0.32537617531430346, "seconds": 76.41688069998054, "train_objective": 0.6147553324699402}
+{"event": "epoch", "seed": 2025, "epoch": 2, "updates": 1510, "val_mse": 0.4235787455909491, "val_mae": 0.30163413427835517, "seconds": 152.09849339997163, "train_objective": 0.45659443736076355}
+{"event": "epoch", "seed": 2025, "epoch": 3, "updates": 2265, "val_mse": 0.40689854037170775, "val_mae": 0.2914047508256774, "seconds": 228.32709029997932, "train_objective": 0.41246476769447327}
+{"event": "training_complete", "seed": 2025, "epochs": 3, "updates": 2265}

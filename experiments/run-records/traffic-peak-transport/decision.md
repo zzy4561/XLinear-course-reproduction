@@ -1,0 +1,7 @@
+# Traffic 96-hour local peak correction
+
+Mandatory diagnostic following the negative path-signature probe. Forecasts use the existing seed 2025 XLinear checkpoint at FP32 with TF32 off. Keep the backbone fixed. The proposed method is a restricted local nonnegative mixing of predicted upper-tail excess, inspired by sparse unbalanced transport. It is not a general UOT solver.
+
+Use train-only per-sensor P90 to split each forecast into baseline and positive excess. Fit four sets of coefficients, one per lead day, with shifts -3 to +3 hours and cap the nonnegative total coefficient at 2. Prediction edges with unavailable shifts retain the original values. Controls: original forecast, amplitude-only (zero shift with a fitted gain), local shifts and variable gain. Ridge penalty 0.002 toward identity.
+
+Fit on the first two thirds of validation issue windows, then embargo 95 windows to avoid shared target hours with the final validation block. Advancement requires at least 0.5% lower MSE and MAE no more than 0.001 above the original, on this final block. Measure direct forecast errors. Oracle timing-only and amplitude-only diagnostics on truly high points are upper-bound probes using ground truth, never deployment modes. Measure end-to-end model forward with the extra calculation. Open the previously used Traffic test period for a follow-up comparison only when a candidate passes this validation gate. Do not claim external validation from previously examined data.

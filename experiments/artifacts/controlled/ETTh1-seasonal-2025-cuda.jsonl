@@ -1,0 +1,1 @@
+{"dataset": "ETTh1", "method": "seasonal", "seed": 2025, "device": "cuda", "cuda_graph": true, "test_mse": 0.07145347446203232, "test_mae": 0.2105110138654709, "test_rmse": 0.26730782716193013, "best_epoch": null, "params": 0, "seconds": 0.01184689998626709, "updates": 0, "peak_allocated_mib": 35.12255859375}

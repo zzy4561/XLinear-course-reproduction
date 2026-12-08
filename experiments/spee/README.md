@@ -2,6 +2,8 @@
 
 本工作区位于课程仓库的 `experiments/spee/`。[研究计划与实施方案](新方案/XLinear-SPEE研究计划与实施方案.pdf)描述 SPEE 的结构、对照和评估。`新方案/runner/campaign_manifest.json` 固定训练配置、配方散列、数据路径与散列。`新方案/runner/cluster/shards.reference.json` 保存此前的调度方案，新的工作区根据已有收据生成自己的任务分片。
 
+[edge-a 和 edge-b 的历史部署源码](deployments/README.md)保存两台节点实际运行版本的差异与源码摘要。
+
 ## 获取数据和检出源码
 
 从包含本目录的课程分支检出代码，在 `experiments/spee/` 中运行以下命令。使用 Python 3.11 和 Git。

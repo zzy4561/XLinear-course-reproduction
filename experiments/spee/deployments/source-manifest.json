@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "base_commit": "1f8c7a6ccb42ba33273bd30592b9b3982345e1fb",
+  "course_commit": "f4fd11240cfa6002e38751c20f63082f3e701e29",
+  "nodes": {
+    "edge-a": {
+      "raw_runner_seal": "c6cddb175236e6e8a012f2050b5e4d637ced4a3edab5915e7ddabd0744d4445c",
+      "raw_seal_members": 32,
+      "migration_bundle_sha256": "164e4bc69494f6fe9062ebc077c3bed046251094b9549b8f0bed48ae9cf75bba",
+      "source_files": [
+        "edge-a/runner/cluster/merge.py"
+      ]
+    },
+    "edge-b": {
+      "raw_runner_seal": "287475a17150d5e821a1a365017735c0deba929525a684820eb42a45347a73f4",
+      "raw_seal_members": 32,
+      "migration_bundle_sha256": "164e4bc69494f6fe9062ebc077c3bed046251094b9549b8f0bed48ae9cf75bba",
+      "source_files": [
+        "edge-b/runner/cluster/merge.py"
+      ]
+    }
+  },
+  "actual_admin_files": {
+    "bootstrap.sh": {
+      "git_path": "experiments/spee/新方案/runner/cluster/bootstrap.sh",
+      "sha256": "f39e7bd5ca72e95b72de2f2609b614a5ee9df074b922dce9176754c7ce145b63"
+    },
+    "environment-requirements.txt": {
+      "git_path": "experiments/spee/新方案/runner/cluster/environment-requirements.txt",
+      "sha256": "356d02e73375884b1b0253e06a9e12e9d0cea2e87960b0f00b99dbd99377f460"
+    },
+    "launch_worker.sh": {
+      "git_path": "experiments/spee/新方案/runner/cluster/launch_worker.sh",
+      "sha256": "b2b83a32c8ee8f5504db3088a1381f86b088857b08a824a1d2c354b843fd41aa"
+    }
+  },
+  "shared_files": [
+    "shared/runner/epoch_checkpoint.py",
+    "shared/runner/plot_paper_tables.py",
+    "shared/runner/cluster/control.py"
+  ],
+  "staged_workspace_files": [
+    "staged-workspace/runner/cluster/bootstrap.sh",
+    "staged-workspace/runner/cluster/environment-requirements.txt"
+  ],
+  "files": {
+    "edge-a/runner/cluster/merge.py": {
+      "sha256": "13d54a6224a402ca638802edbe51abee5d90298739c9067d06f0412012909556",
+      "bytes": 17579
+    },
+    "edge-b/runner/cluster/merge.py": {
+      "sha256": "4c9a54db44d1dc966d5e9f0521c10a859f5e1c37bc31c4bd5258e41500fa0297",
+      "bytes": 17085
+    },
+    "shared/runner/cluster/control.py": {
+      "sha256": "27b5c0e082b58a5f95fba75a3a0f726971f870f10537bffea9d5ff39777f8a91",
+      "bytes": 16448
+    },
+    "shared/runner/epoch_checkpoint.py": {
+      "sha256": "ea69e5f1406d5dd1308dab7325b5d6b85a7337f587d341d1707b212bc35e5fe5",
+      "bytes": 3033
+    },
+    "shared/runner/plot_paper_tables.py": {
+      "sha256": "48b76f2aca0c0447693f9091225e8addeabb391f7e9687d5fbaa0bc0fd4b3fc0",
+      "bytes": 29123
+    },
+    "staged-workspace/runner/cluster/bootstrap.sh": {
+      "sha256": "154a9de3dbfd4ca56c3cb4ca6e6c6cec1a8fe117d571c1527106c59c93f69d9c",
+      "bytes": 2211
+    },
+    "staged-workspace/runner/cluster/environment-requirements.txt": {
+      "sha256": "263cf039039cf02f59dbd9fb559c65be239781bc6a7338b6efa16fadd2557671",
+      "bytes": 317
+    }
+  },
+  "frozen_campaign_sha256": "8d1d70c4252c3e4ea405261c745e5e6252098bf169fa5741d097e990b64d5fee",
+  "frozen_shard_sha256": "3ada45c7723548dd51f1fc967cd697f360185f1a27923d111409cd3cb51df1f7",
+  "normalized_control": {
+    "path": "shared/runner/cluster/control.py",
+    "replacements": [
+      "external JSON node configuration",
+      "known-host verification",
+      "optional stdin password input",
+      "portable local Python",
+      "configuration-validation regex import"
+    ]
+  }
+}

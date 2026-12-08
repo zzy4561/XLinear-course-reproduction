@@ -1,0 +1,6 @@
+{"event": "start", "seed": 2027, "horizon": 336, "history": 96, "epochs": 3, "training_batch": 16, "dataset_sha256": "cb06463d56fa17d87f47027cd9389ceae82a69eddee51cdb61480e120dab0b16"}
+{"event": "epoch", "seed": 2027, "epoch": 1, "updates": 740, "train_mse": 0.4308156669139862, "val_mse": 0.46575858163079403, "val_mae": 0.32108903414849804, "seconds": 97.40199749998283}
+{"event": "epoch", "seed": 2027, "epoch": 2, "updates": 1480, "train_mse": 0.3525756001472473, "val_mse": 0.4232461320479919, "val_mae": 0.29287739452845757, "seconds": 195.04357280000113}
+{"event": "epoch", "seed": 2027, "epoch": 3, "updates": 2220, "train_mse": 0.3138074576854706, "val_mse": 0.4087535247339351, "val_mae": 0.2800896877023955, "seconds": 297.6765690000029}
+{"event": "training_complete", "seed": 2027, "epochs": 3, "updates": 2220}
+{"event": "checkpoint_identity", "sha256": "e71a86794fee23e528c7716f5de315c72ef4e44a8fc16a9a618934c546a51df1"}

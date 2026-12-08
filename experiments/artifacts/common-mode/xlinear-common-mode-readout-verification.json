@@ -1,0 +1,44 @@
+{
+  "traffic_96": {
+    "later_1": {
+      "out_of_sample_aggregate_max_abs": 3.0517578125e-05,
+      "native_prediction_plus_readout_max_abs": 1.341104507446289e-06,
+      "change_in_orthogonal_complement_max_abs": 8.745118975639343e-07,
+      "future_value_perturbation_changed_aggregate": false
+    },
+    "later_2": {
+      "out_of_sample_aggregate_max_abs": 2.288818359375e-05,
+      "native_prediction_plus_readout_max_abs": 9.5367431640625e-07,
+      "change_in_orthogonal_complement_max_abs": 9.834766387939453e-07,
+      "future_value_perturbation_changed_aggregate": false
+    }
+  },
+  "traffic_336": {
+    "later_1": {
+      "out_of_sample_aggregate_max_abs": 2.47955322265625e-05,
+      "native_prediction_plus_readout_max_abs": 1.0728836059570312e-06,
+      "change_in_orthogonal_complement_max_abs": 1.3113021850585938e-06,
+      "future_value_perturbation_changed_aggregate": false
+    },
+    "later_2": {
+      "out_of_sample_aggregate_max_abs": 2.288818359375e-05,
+      "native_prediction_plus_readout_max_abs": 1.9073486328125e-06,
+      "change_in_orthogonal_complement_max_abs": 1.043081283569336e-06,
+      "future_value_perturbation_changed_aggregate": false
+    }
+  },
+  "electricity_96": {
+    "later_1": {
+      "out_of_sample_aggregate_max_abs": 3.814697265625e-06,
+      "native_prediction_plus_readout_max_abs": 5.960464477539062e-07,
+      "change_in_orthogonal_complement_max_abs": 3.296881914138794e-07,
+      "future_value_perturbation_changed_aggregate": false
+    },
+    "later_2": {
+      "out_of_sample_aggregate_max_abs": 3.814697265625e-06,
+      "native_prediction_plus_readout_max_abs": 5.960464477539062e-07,
+      "change_in_orthogonal_complement_max_abs": 5.364418029785156e-07,
+      "future_value_perturbation_changed_aggregate": false
+    }
+  }
+}

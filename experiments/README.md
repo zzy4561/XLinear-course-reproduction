@@ -11,6 +11,7 @@
 | 预测残差和尖峰诊断 | Traffic 的日历残差、尖峰加权和签名探测，保留结果、阶段设计和未通过筛选的方法 | [日历校正](artifacts/traffic-calendar-residual-evidence.zip) · [峰值方案](artifacts/traffic-peak-method-evidence.zip) · [签名实验](artifacts/traffic-signature-onset-evidence.zip) · [运行记录](run-records/) |
 | 周历史校正 | Traffic 96 步三种子和 336 步单种子，含窄模型、简单混合、延迟与逐天误差对照 | [96 步结果](artifacts/traffic-weekly-analogs-results.json) · [96 步复现包](artifacts/traffic-weekly-analogs-evidence.zip) · [336 步结果](artifacts/traffic-336-weekly-analog-results.json) · [336 步复现包](artifacts/traffic-336-weekly-analog-evidence.zip) |
 | 周历史校正跨数据集验证 | ETTh1、ETTh2 的 MS 实验未改善。Electricity 的 321 路多变量任务用三种子和 96、192 小时历史做对照 | [ETT 结果](artifacts/ett-weekly-transfer-results.json) · [ETT 复现包](artifacts/ett-weekly-transfer-evidence.zip) · [Electricity 结果](artifacts/electricity-weekly-analogs-results.json) · [Electricity 复现包](artifacts/electricity-weekly-analogs-evidence.zip) |
+| 共同波动预测头 | Traffic 96／336 步和 Electricity 96 步，各三种子，底座输入为过去 96 小时。含独立前向校验和迁移诊断 | [方法与复跑命令](common-mode-readout.md) · [逐种子与逐天结果](artifacts/common-mode/) |
 
 ## 主要测量结果
 
@@ -23,4 +24,4 @@
 - [课程 README](../README-course.md) 提供 ETT 复现和 Traffic 96 等价推理的仓库内运行入口。[推理转换实现](../project/fold_xlinear_inference.py) 可直接加载已训练的多变量 XLinear 权重。
 - [实验产物](artifacts/) 保存结果 JSON、图表、历史复现包和报告。[运行记录](run-records/) 保存训练与评估日志、协议、设计记录和阶段结果。归档里的本机绝对路径换成了相对路径。
 - [历史脚本](scripts/) 按实验时的独立工作目录布局保存。复跑时建立单独目录，将课程仓库检出为其中的 `XLinear-course-reproduction/`，按对应复现包的说明把所需脚本放到仓库旁。旧脚本需要前序权重时，先按各运行协议重新训练。数据按复现说明下载，登记的校验值可用于核对版本。
-- Traffic 96 及 Electricity 对照采用每模型三轮的固定预算。Traffic 336 的结论来自一个种子。Traffic 多次迭代使用了同段测试数据，Electricity 使用单独的测试集。精度与速度结果应结合各文件里的 dtype 和同设备测量配置解读。
+- Traffic 和 Electricity 的上述实验采用每模型三轮的固定预算。Traffic 336 的等价推理和周历史校正早期报告使用种子 2028，共同波动预测头的 336 步实验使用三个种子。各项精度与速度结果应结合对应数据划分、dtype 和同设备测量配置解读。

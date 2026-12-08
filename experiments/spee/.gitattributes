@@ -1,0 +1,6 @@
+* -text
+新方案/runner/campaign_manifest.json whitespace=cr-at-eol
+新方案/runner/cluster/shards.reference.json whitespace=cr-at-eol
+新方案/runner/migration/current-reference.json whitespace=cr-at-eol
+新方案/runner/recipes/pems03_historical_ms.sh whitespace=cr-at-eol,-blank-at-eol
+xian/work/dl-full-audit/published_scores.tsv whitespace=cr-at-eol,-blank-at-eol

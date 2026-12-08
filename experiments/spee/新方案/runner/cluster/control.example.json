@@ -1,0 +1,26 @@
+{
+  "run_name": "spee-reproduction",
+  "nodes": {
+    "edge-a": {
+      "host": "edge-a.example.invalid",
+      "port": 22,
+      "user": "operator",
+      "workspace_parent": "/srv/experiments",
+      "python": "/usr/bin/python3"
+    },
+    "edge-b": {
+      "host": "edge-b.example.invalid",
+      "port": 22,
+      "user": "operator",
+      "workspace_parent": "/srv/experiments",
+      "python": "/usr/bin/python3"
+    },
+    "backup": {
+      "host": "backup.example.invalid",
+      "port": 22,
+      "user": "operator",
+      "workspace_parent": "/srv/experiments",
+      "python": "/usr/bin/python3"
+    }
+  }
+}

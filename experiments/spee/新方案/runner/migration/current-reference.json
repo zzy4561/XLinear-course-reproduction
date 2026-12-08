@@ -1,0 +1,831 @@
+{
+  "schema": 1,
+  "suite_id": "spee-migration-v1",
+  "captured_at": "2026-12-08T02:12:02.862051+00:00",
+  "planned": 1570,
+  "unassigned_pending_training": 0,
+  "campaign_sha256": "8d1d70c4252c3e4ea405261c745e5e6252098bf169fa5741d097e990b64d5fee",
+  "node_gpus": {
+    "edge-a": "RTX 3070",
+    "edge-b": "RTX 3070",
+    "backup": "RTX 4090"
+  },
+  "between_card_reference": {
+    "rtx4090_over_rtx3070": 2.0,
+    "exact_geometry_overlaps": 0
+  },
+  "comparison": {
+    "etth1-ms": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.2646828356664628,
+        "source": "transferred-between-cards",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.1323414178332314,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "etth1-m": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.2495389595325759,
+        "source": "related-on-card",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.05408681716711725,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "weather-long": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 2.790422686198611,
+        "source": "related-on-card",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.9619144501787636,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "realworld-ms": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 6.426309258931117,
+        "source": "transferred-between-cards",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 3.2131546294655586,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "electricity-ms": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 1.746089104252557,
+        "source": "same-configuration",
+        "samples": 7
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.8730445521262785,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "traffic-ms": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 11.714926917975147,
+        "source": "same-configuration",
+        "samples": 7
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 5.879542161780409,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "electricity-m": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 43.56751255209868,
+        "source": "same-configuration",
+        "samples": 8
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 21.74241601244236,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "traffic-m336": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 65.08979597698878,
+        "source": "related-on-card",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 17.739548996478938,
+        "source": "same-configuration",
+        "samples": 8
+      }
+    },
+    "traffic-m720": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 81.22257944977228,
+        "source": "related-on-card",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 21.039698413945736,
+        "source": "same-configuration",
+        "samples": 8
+      }
+    },
+    "pems03-ms": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 8.309154770859264,
+        "source": "transferred-between-cards",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 4.154577385429632,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "pems07-ms": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 9.092271215375513,
+        "source": "transferred-between-cards",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 4.9344559910241514,
+        "source": "same-configuration",
+        "samples": 7
+      }
+    },
+    "ext-timemixer-light": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 2.1623496840863177,
+        "source": "same-configuration",
+        "samples": 1
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.9827801369001159,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "ext-timemixer-wide": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 102.72537122036077,
+        "source": "same-configuration",
+        "samples": 1
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 57.65840722937912,
+        "source": "transferred-between-cards",
+        "samples": 2
+      }
+    },
+    "ext-timexer-pems": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 4.3507747661943235,
+        "source": "same-configuration",
+        "samples": 1
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 2.5392611917789045,
+        "source": "transferred-between-cards",
+        "samples": 3
+      }
+    },
+    "ext-patchtst-heavy": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 705.2926555923705,
+        "source": "transferred-between-cards",
+        "samples": 4
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 247.62792615592477,
+        "source": "same-configuration",
+        "samples": 1
+      }
+    },
+    "ext-patchtst-realworld": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 29.034971946492117,
+        "source": "transferred-between-cards",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 14.517485973246059,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "ext-timexer-light": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 2.593776182110032,
+        "source": "transferred-between-cards",
+        "samples": 5
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 1.296888091055016,
+        "source": "transferred-between-cards",
+        "samples": 5
+      }
+    },
+    "ext-dlinear-light": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.23228090893996095,
+        "source": "transferred-between-cards",
+        "samples": 1
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.11614045446998048,
+        "source": "related-on-card",
+        "samples": 1
+      }
+    },
+    "ext-rlinear-light": {
+      "RTX 3070": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.23228090893996095,
+        "source": "transferred-between-cards",
+        "samples": 1
+      },
+      "RTX 4090": {
+        "metric": "seconds_per_epoch",
+        "seconds": 0.11614045446998048,
+        "source": "related-on-card",
+        "samples": 1
+      }
+    },
+    "profile-weather-long": {
+      "RTX 4090": {
+        "metric": "seconds_per_iteration",
+        "source": "measured",
+        "seconds": 0.0026949667558073998,
+        "samples": 100
+      }
+    },
+    "latency-425012": {
+      "RTX 3060 Laptop GPU": {
+        "metric": "seconds_per_inference",
+        "source": "measured",
+        "seconds": 0.0016736639738082885
+      }
+    }
+  },
+  "groups": [
+    {
+      "pending": 1,
+      "estimated": 1,
+      "wall": {
+        "low": 5.324001180957778,
+        "typical": 9.322809089399609,
+        "high": 16.297196815389277
+      },
+      "reference_quality": {
+        "related-on-card": 1
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "linear-light",
+      "probe": "ext-dlinear-light"
+    },
+    {
+      "pending": 1,
+      "estimated": 1,
+      "wall": {
+        "low": 5.324001180957778,
+        "typical": 9.322809089399609,
+        "high": 16.297196815389277
+      },
+      "reference_quality": {
+        "related-on-card": 1
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "linear-light",
+      "probe": "ext-rlinear-light"
+    },
+    {
+      "pending": 4,
+      "estimated": 4,
+      "wall": {
+        "low": 227.3186361921448,
+        "typical": 832.1070605662957,
+        "high": 4266.680698884164
+      },
+      "reference_quality": {
+        "transferred-between-cards": 4
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "patchtst-light",
+      "probe": "ext-patchtst-realworld"
+    },
+    {
+      "pending": 12,
+      "estimated": 12,
+      "wall": {
+        "low": 3555.3225005464283,
+        "typical": 11159.755264883463,
+        "high": 45677.660533409784
+      },
+      "reference_quality": {
+        "related-on-card": 12
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "patchtst-pems",
+      "probe": "ext-patchtst-heavy"
+    },
+    {
+      "pending": 12,
+      "estimated": 12,
+      "wall": {
+        "low": 163.49595465984072,
+        "typical": 664.4221916608806,
+        "high": 2895.1334648973443
+      },
+      "reference_quality": {
+        "transferred-between-cards": 12
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "timemixer-light",
+      "probe": "ext-timemixer-light"
+    },
+    {
+      "pending": 7,
+      "estimated": 7,
+      "wall": {
+        "low": 4215.206011746883,
+        "typical": 11067.963188807587,
+        "high": 36905.632874613926
+      },
+      "reference_quality": {
+        "transferred-between-cards": 7
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "timemixer-wide",
+      "probe": "ext-timemixer-wide"
+    },
+    {
+      "pending": 1,
+      "estimated": 1,
+      "wall": {
+        "low": 6.4640873730045305,
+        "typical": 18.671992819495145,
+        "high": 76.8444045527508
+      },
+      "reference_quality": {
+        "transferred-between-cards": 1
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "timexer-light",
+      "probe": "ext-timexer-light"
+    },
+    {
+      "pending": 13,
+      "estimated": 13,
+      "wall": {
+        "low": 175.16677605001684,
+        "typical": 444.5888307655986,
+        "high": 1629.286794856661
+      },
+      "reference_quality": {
+        "transferred-between-cards": 13
+      },
+      "node": "backup",
+      "kind": "external",
+      "family": "timexer-pems",
+      "probe": "ext-timexer-pems"
+    },
+    {
+      "pending": 16,
+      "estimated": 16,
+      "wall": {
+        "low": 3542.8050400025622,
+        "typical": 10777.728277984352,
+        "high": 26856.320694960883
+      },
+      "reference_quality": {
+        "transferred-between-cards": 16
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "electricity-m",
+      "probe": "electricity-m"
+    },
+    {
+      "pending": 14,
+      "estimated": 14,
+      "wall": {
+        "low": 139.67272506432425,
+        "typical": 323.4702175223196,
+        "high": 758.0697226762878
+      },
+      "reference_quality": {
+        "transferred-between-cards": 14
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "electricity-ms",
+      "probe": "electricity-ms"
+    },
+    {
+      "pending": 224,
+      "estimated": 224,
+      "wall": {
+        "low": 2740.767979824004,
+        "typical": 6722.486319403796,
+        "high": 16479.343307514955
+      },
+      "reference_quality": {
+        "transferred-between-cards": 224
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "light-m",
+      "probe": "etth1-m"
+    },
+    {
+      "pending": 170,
+      "estimated": 170,
+      "wall": {
+        "low": 2034.846603945565,
+        "typical": 4927.770964527583,
+        "high": 11748.4589432152
+      },
+      "reference_quality": {
+        "transferred-between-cards": 170
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "light-ms",
+      "probe": "etth1-ms"
+    },
+    {
+      "pending": 133,
+      "estimated": 133,
+      "wall": {
+        "low": 1667.988126365761,
+        "typical": 4103.286146207677,
+        "high": 9793.62321749126
+      },
+      "reference_quality": {
+        "transferred-between-cards": 133
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "long-m",
+      "probe": "weather-long"
+    },
+    {
+      "pending": 63,
+      "estimated": 63,
+      "wall": {
+        "low": 1792.6804548134153,
+        "typical": 4667.032379251367,
+        "high": 11854.16239890283
+      },
+      "reference_quality": {
+        "transferred-between-cards": 63
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "pems-ms",
+      "probe": "pems03-ms"
+    },
+    {
+      "pending": 15,
+      "estimated": 15,
+      "wall": {
+        "low": 930.1569117129309,
+        "typical": 1732.4822167534073,
+        "high": 3125.3783724090913
+      },
+      "reference_quality": {
+        "same-configuration": 1,
+        "related-on-card": 14
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "pems07-ms",
+      "probe": "pems07-ms"
+    },
+    {
+      "pending": 91,
+      "estimated": 91,
+      "wall": {
+        "low": 648.8276274001305,
+        "typical": 1412.5945563769244,
+        "high": 3120.6260851798215
+      },
+      "reference_quality": {
+        "transferred-between-cards": 91
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "realworld-ms",
+      "probe": "realworld-ms"
+    },
+    {
+      "pending": 8,
+      "estimated": 8,
+      "wall": {
+        "low": 2099.857285652997,
+        "typical": 3683.819799391222,
+        "high": 6807.4666288737635
+      },
+      "reference_quality": {
+        "related-on-card": 8
+      },
+      "node": "backup",
+      "kind": "training",
+      "family": "traffic-m",
+      "probe": "traffic-m336"
+    },
+    {
+      "pending": 3,
+      "estimated": 3,
+      "wall": {
+        "low": 2599.7388895721815,
+        "typical": 3176.779133624612,
+        "high": 4075.397291039503
+      },
+      "reference_quality": {
+        "same-configuration": 3
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "electricity-m",
+      "probe": "electricity-m"
+    },
+    {
+      "pending": 7,
+      "estimated": 7,
+      "wall": {
+        "low": 171.0453442526847,
+        "typical": 317.8822260388811,
+        "high": 581.4321181719299
+      },
+      "reference_quality": {
+        "related-on-card": 7
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "electricity-ms",
+      "probe": "electricity-ms"
+    },
+    {
+      "pending": 111,
+      "estimated": 111,
+      "wall": {
+        "low": 2196.0203984251643,
+        "typical": 3850.7199972371345,
+        "high": 7018.381994888717
+      },
+      "reference_quality": {
+        "related-on-card": 111
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "light-m",
+      "probe": "etth1-m"
+    },
+    {
+      "pending": 46,
+      "estimated": 46,
+      "wall": {
+        "low": 415.7244955743727,
+        "typical": 1026.2660105058799,
+        "high": 2312.6650262646995
+      },
+      "reference_quality": {
+        "transferred-between-cards": 46
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "light-ms",
+      "probe": "etth1-ms"
+    },
+    {
+      "pending": 30,
+      "estimated": 30,
+      "wall": {
+        "low": 988.3151561202183,
+        "typical": 1733.3599230179263,
+        "high": 3178.2158575831627
+      },
+      "reference_quality": {
+        "related-on-card": 30
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "long-m",
+      "probe": "weather-long"
+    },
+    {
+      "pending": 14,
+      "estimated": 14,
+      "wall": {
+        "low": 219.4652934247674,
+        "typical": 545.0481490800926,
+        "high": 1336.1551487435827
+      },
+      "reference_quality": {
+        "transferred-between-cards": 14
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "pems-ms",
+      "probe": "pems03-ms"
+    },
+    {
+      "pending": 57,
+      "estimated": 57,
+      "wall": {
+        "low": 795.350300770542,
+        "typical": 1929.2198912803651,
+        "high": 4684.406345008916
+      },
+      "reference_quality": {
+        "transferred-between-cards": 57
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "realworld-ms",
+      "probe": "realworld-ms"
+    },
+    {
+      "pending": 7,
+      "estimated": 7,
+      "wall": {
+        "low": 817.4466611480408,
+        "typical": 1503.243849483233,
+        "high": 2774.3511215439808
+      },
+      "reference_quality": {
+        "related-on-card": 7
+      },
+      "node": "edge-a",
+      "kind": "training",
+      "family": "traffic-ms",
+      "probe": "traffic-ms"
+    },
+    {
+      "pending": 2,
+      "estimated": 2,
+      "wall": {
+        "low": 84.47539534532788,
+        "typical": 265.5638004780522,
+        "high": 1281.8190023902612
+      },
+      "reference_quality": {
+        "transferred-between-cards": 2
+      },
+      "node": "edge-b",
+      "kind": "external",
+      "family": "patchtst-light",
+      "probe": "ext-patchtst-realworld"
+    },
+    {
+      "pending": 3,
+      "estimated": 3,
+      "wall": {
+        "low": 99.5764845817481,
+        "typical": 387.5085373105584,
+        "high": 1017.575550288863
+      },
+      "reference_quality": {
+        "related-on-card": 3
+      },
+      "node": "edge-b",
+      "kind": "external",
+      "family": "timemixer-light",
+      "probe": "ext-timemixer-light"
+    },
+    {
+      "pending": 124,
+      "estimated": 124,
+      "wall": {
+        "low": 2165.2607884584736,
+        "typical": 3796.527699049956,
+        "high": 6905.776243242419
+      },
+      "reference_quality": {
+        "related-on-card": 124
+      },
+      "node": "edge-b",
+      "kind": "training",
+      "family": "light-m",
+      "probe": "etth1-m"
+    },
+    {
+      "pending": 96,
+      "estimated": 96,
+      "wall": {
+        "low": 1637.6337678807752,
+        "typical": 4058.494741597223,
+        "high": 9881.857297628925
+      },
+      "reference_quality": {
+        "transferred-between-cards": 96
+      },
+      "node": "edge-b",
+      "kind": "training",
+      "family": "light-ms",
+      "probe": "etth1-ms"
+    },
+    {
+      "pending": 38,
+      "estimated": 38,
+      "wall": {
+        "low": 1202.2828078901146,
+        "typical": 2108.601417351081,
+        "high": 3864.8126220995027
+      },
+      "reference_quality": {
+        "related-on-card": 38
+      },
+      "node": "edge-b",
+      "kind": "training",
+      "family": "long-m",
+      "probe": "weather-long"
+    },
+    {
+      "pending": 14,
+      "estimated": 14,
+      "wall": {
+        "low": 720.6844345899369,
+        "typical": 1873.736651461756,
+        "high": 4912.334564974156
+      },
+      "reference_quality": {
+        "transferred-between-cards": 14
+      },
+      "node": "edge-b",
+      "kind": "training",
+      "family": "pems-ms",
+      "probe": "pems03-ms"
+    },
+    {
+      "pending": 21,
+      "estimated": 21,
+      "wall": {
+        "low": 132.37500015427065,
+        "typical": 277.1545689095673,
+        "high": 588.5377719334336
+      },
+      "reference_quality": {
+        "transferred-between-cards": 21
+      },
+      "node": "edge-b",
+      "kind": "training",
+      "family": "realworld-ms",
+      "probe": "realworld-ms"
+    },
+    {
+      "pending": 14,
+      "estimated": 14,
+      "wall": {
+        "low": 2047.311728181125,
+        "typical": 3766.2058150704934,
+        "high": 6954.180757880412
+      },
+      "reference_quality": {
+        "related-on-card": 14
+      },
+      "node": "edge-b",
+      "kind": "training",
+      "family": "traffic-ms",
+      "probe": "traffic-ms"
+    }
+  ]
+}

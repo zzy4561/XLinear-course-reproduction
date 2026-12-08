@@ -2,6 +2,8 @@
 
 本仓库包含 XLinear（AAAI 2026）的复现代码，以及时间门控投影权重共享和近等参消融。环境、实验入口和数据获取命令见[课程 README](README-course.md)。
 
+SPEE 的全量复现、分片和续跑入口见 [SPEE 实验工作区](experiments/spee/README.md)。新卡的训练测速脚本、对比口径和工期估算命令见 [GPU 测速与迁移方案](experiments/spee/新方案/SPEE-GPU测速与迁移方案.md)。
+
 本项目基于[作者仓库](https://github.com/Zaiwen/XLinear)的[固定提交](https://github.com/Zaiwen/XLinear/tree/8398e656e945da84a79e8b2f64af8f3f68842e19)，保留作者历史和 MIT 许可。克隆课程仓库后，可添加原作者仓库作为上游远程：
 
 ```bash

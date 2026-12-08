@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "suite_id": "spee-migration-v1",
+  "workloads": [
+    {"id": "etth1-ms", "kind": "training", "family": "light-ms", "case_id": "table-2-etth1-ms-l96-h96-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "etth1-m", "kind": "training", "family": "light-m", "case_id": "table-4-etth1-m-l96-h96-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "weather-long", "kind": "training", "family": "long-m", "case_id": "table-6-weather-m-l512-h96-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "realworld-ms", "kind": "training", "family": "realworld-ms", "case_id": "table-3-425012-ms-l96-h720-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "electricity-ms", "kind": "training", "family": "electricity-ms", "case_id": "table-2-electricity-ms-l96-h336-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "traffic-ms", "kind": "training", "family": "traffic-ms", "case_id": "table-2-traffic-ms-l96-h720-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "electricity-m", "kind": "training", "family": "electricity-m", "case_id": "table-4-electricity-m-l96-h720-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "traffic-m336", "kind": "training", "family": "traffic-m", "case_id": "table-4-traffic-m-l96-h336-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "traffic-m720", "kind": "training", "family": "traffic-m", "case_id": "table-4-traffic-m-l96-h720-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "pems03-ms", "kind": "training", "family": "pems-ms", "case_id": "table-5-pems03-ms-l96-h96-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "pems07-ms", "kind": "training", "family": "pems07-ms", "case_id": "table-5-pems07-ms-l96-h96-xlinear-sigmoid-controlled-spee-s2025"},
+    {"id": "ext-timemixer-light", "kind": "external", "family": "timemixer-light", "task_id": "table2-TimeMixer-etth1-l96-h96-s2025"},
+    {"id": "ext-timemixer-wide", "kind": "external", "family": "timemixer-wide", "task_id": "figure3-TimeMixer-electricity-l96-h96-s2025"},
+    {"id": "ext-timexer-pems", "kind": "external", "family": "timexer-pems", "task_id": "table5-TimeXer-pems03-l96-h96-s2025"},
+    {"id": "ext-patchtst-heavy", "kind": "external", "family": "patchtst-pems", "task_id": "table5-PatchTST-pems07-l96-h96-s2025"},
+    {"id": "ext-patchtst-realworld", "kind": "external", "family": "patchtst-light", "task_id": "table3-PatchTST-gtd_s-l96-h720-s2025"},
+    {"id": "ext-timexer-light", "kind": "external", "family": "timexer-light", "task_id": "figure4-accuracy-TimeXer-weather-l96-h96-s2025"},
+    {"id": "ext-dlinear-light", "kind": "external", "family": "linear-light", "task_id": "figure4-accuracy-DLinear-weather-l96-h96-s2025"},
+    {"id": "ext-rlinear-light", "kind": "external", "family": "linear-light", "task_id": "figure4-accuracy-RLinear-weather-l96-h96-s2025"},
+    {"id": "profile-weather-long", "kind": "profile", "family": "training-profile", "task_id": "figure8-weather-l1536-h96-b32-spee", "figure": 8, "lookback": 1536, "horizon": 96, "batch": 32, "method": "spee"},
+    {"id": "latency-425012", "kind": "latency", "family": "inference", "dataset": "425012", "lookback": 96, "horizon": 96}
+  ]
+}

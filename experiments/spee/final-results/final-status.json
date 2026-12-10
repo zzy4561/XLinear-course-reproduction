@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "complete": true,
+  "counts": {
+    "node_tasks": 1570,
+    "controlled_settings": 195,
+    "paper_rows": 904
+  },
+  "nodes": {
+    "node-a": {
+      "complete": true,
+      "tasks": 327,
+      "training": 316,
+      "external": 11
+    },
+    "node-b": {
+      "complete": true,
+      "tasks": 331,
+      "training": 322,
+      "external": 9
+    },
+    "node-c": {
+      "complete": true,
+      "tasks": 912,
+      "training": 763,
+      "external": 129,
+      "profile": 20
+    }
+  },
+  "training": {
+    "pilot": {
+      "measured": 36,
+      "reused": 0
+    },
+    "official-original": {
+      "measured": 68,
+      "reused": 143
+    },
+    "official-spee": {
+      "measured": 195,
+      "reused": 0
+    },
+    "controlled": {
+      "measured": 1146,
+      "reused": 0
+    }
+  },
+  "external": {
+    "table2": {
+      "required": 28,
+      "validated": 28,
+      "pending": 0,
+      "failed": 0
+    },
+    "table3": {
+      "required": 60,
+      "validated": 60,
+      "pending": 0,
+      "failed": 0
+    },
+    "table5": {
+      "required": 32,
+      "validated": 32,
+      "pending": 0,
+      "failed": 0
+    },
+    "figure1": {
+      "required": 28,
+      "validated": 28,
+      "pending": 0,
+      "failed": 0
+    },
+    "figure4": {
+      "required": 8,
+      "validated": 8,
+      "pending": 0,
+      "failed": 0
+    },
+    "figure8": {
+      "required": 35,
+      "validated": 35,
+      "pending": 0,
+      "failed": 0
+    },
+    "figure4-accuracy": {
+      "required": 8,
+      "validated": 8,
+      "pending": 0,
+      "failed": 0
+    },
+    "figure3": {
+      "required": 5,
+      "validated": 5,
+      "pending": 0,
+      "failed": 0
+    },
+    "figure5": {
+      "required": 2,
+      "validated": 2,
+      "pending": 0,
+      "failed": 0
+    }
+  },
+  "paired_seed_groups": 195,
+  "matched_seed_pairs": 585,
+  "matched_training_runs": 1170,
+  "xlinear_profiles": {
+    "required": 20,
+    "validated": 20
+  },
+  "input_fingerprints_verified": 59
+}
